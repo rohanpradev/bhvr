@@ -8,6 +8,7 @@
 		"dev": "bun --watch run src/index.ts && tsc --watch"
 	},
 	"dependencies": {
+		"@scalar/hono-api-reference": "^0.9.30",
 		"hono": "^4.10.8",
 		"shared": "workspace:*"
 	},
